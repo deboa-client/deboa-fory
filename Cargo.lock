@@ -62,9 +62,9 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "deboa"
-version = "0.1.5"
+version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "34a5efeb46424514ea2b2f6a988cd2c0148b45e2053ae927ae11909619c5e24d"
+checksum = "f821553e7a6a77366f4f3f954159ccbcc1e91b2fc826b2e8262134b496b15b3f"
 dependencies = [
  "async-lock",
  "base64",
