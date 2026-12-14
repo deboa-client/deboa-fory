@@ -19,3 +19,7 @@ default = []
 deboa = { version = "0.1.8", default-features = false }
 fory = "1.7.6"
 http = { version = "1.6.0" }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tokio = { version = "1", features = ["macros", "rt"] }
