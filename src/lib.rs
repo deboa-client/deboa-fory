@@ -9,8 +9,8 @@ use deboa::{
 use fory::{Fory, Serializer};
 use http::header;
 
-//#[cfg(test)]
-//mod tests;
+#[cfg(test)]
+mod tests;
 
 /// Fory request builder extension
 pub trait ForyRequestBuilder {

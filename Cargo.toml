@@ -7,7 +7,7 @@ repository = "https://github.com/ararog/deboa-fory"
 homepage = "https://github.com/ararog/deboa-fory"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
-rust-version = "1.88.0"
+rust-version = "1.90.0"
 description = "Apache Fory serializer support for Deboa"
 keywords = ["http", "networking", "rest", "serializer", "fory"]
 publish = true
@@ -16,6 +16,10 @@ publish = true
 default = []
 
 [dependencies]
-deboa = { version = "0.1.5", default-features = false }
+deboa = { version = "0.1.8", default-features = false }
 fory = "1.7.6"
 http = { version = "1.6.0" }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tokio = { version = "1", features = ["macros", "rt"] }
